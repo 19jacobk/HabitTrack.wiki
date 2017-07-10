@@ -72,14 +72,22 @@ _planning your app_
 #### Week 2
 _finishing a usable build_
   create calendar view screen - 5 days
+    download calendar and learn to implement its features - 1 day
+    Add code to create events - 2 days
+    Add code to display events - 2 days
 
 #### Week 3
-  finish calendar view screen - 2 days
-  begin on daily screen - 3 days
+  finish up calendar view screen - 1 day
+  work on daily screen - 4 days
+    Format table view cells - 1 day
+    add implementation of CoreData - 1 day
+    add code for table view cell display - 2 days
+
 
 #### Week 4
   finish daily screen - 1 day
-  create options screen - 4 days
+  create options screen - 2 days
+    Add coloring options - 2 days
 
 #### Week 5
 _starting the polish_

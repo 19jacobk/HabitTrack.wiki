@@ -13,7 +13,6 @@
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
@@ -43,8 +42,11 @@ I will use CoreData and a calendar API
 #### Views, View Controllers, and other Classes
 * Views
   scheduling view - contains calendar that can be clicked on to create goals
+
   options view - used to customize colors of goals
+
   daily view - shows goals for the day
+
 
 * View Controllers
   scheduling view controller - will contain code for creating goals and displaying them

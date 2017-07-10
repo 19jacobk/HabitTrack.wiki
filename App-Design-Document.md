@@ -50,8 +50,11 @@ I will use CoreData and a calendar API
 
 * View Controllers
   scheduling view controller - will contain code for creating goals and displaying them
+
   options view - will contain buttons that change color schemes
+
   daily view - will display the day's goals and can be easily deleted here
+
   
 * Other Classes
   coredatahelper - will contain add and delete and retrieve functions
@@ -68,37 +71,37 @@ I will use CoreData and a calendar API
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planning your app_
-  drawing out a clear app road map - 2 days
+_finishing a usable build_
+    download calendar and learn to implement its features - 1 day
+
+    Add code to create goals with coreData - 1 day
+
+    
 
 #### Week 2
-_finishing a usable build_
-  create calendar view screen - 5 days
-    download calendar and learn to implement its features - 1 day
-    Add code to create events - 2 days
-    Add code to display events - 2 days
-
-#### Week 3
-  finish up calendar view screen - 1 day
-  work on daily screen - 4 days
-    Format table view cells - 1 day
     add implementation of CoreData - 1 day
+
     add code for table view cell display - 2 days
 
 
-#### Week 4
+#### Week 3
   finish daily screen - 1 day
-  create options screen - 2 days
-    Add coloring options - 2 days
+
+  create and implement options screen - 2 days
+
+  make profile page and point system - 2 days
+
+
+#### Week 4
+_starting the polish_
+
+  request app icon from friend and make app more colorful and nice - 2 days
 
 #### Week 5
-_starting the polish_
-  add point system- 4 days
-  begin polishing, get app icon - 1 day
-
-#### Week 6
 _submitting to the App Store_
-  clear up all bugs and improve looks - 3 days
-  add finishing touches - 2 days
+
+  clean up and make finishing touches - 2 days
+  get screenshots, description, etc. - 1 day
+  
 
 [Back to top ^](#)

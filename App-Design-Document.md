@@ -74,28 +74,36 @@ I will use CoreData and a calendar API
 _finishing a usable build_
     download calendar and learn to implement its features - 1 day
 
+    Create Calendar and Add Goal storyboards - 1 day
+
     Add code to create goals with coreData - 1 day
 
-    
+    Display Goals on calendar - 1 day
+
+    Add TableView and display goals - 1 day
 
 #### Week 2
-    add implementation of CoreData - 1 day
 
-    add code for table view cell display - 2 days
+    Fix Weird calendar view goal bug - 2 days
 
+    Add completion code - 2 days
+
+    Add notifications - 1 day
 
 #### Week 3
-  finish daily screen - 1 day
+  
+    Color up and clean up - 3 days
 
-  create and implement options screen - 2 days
+    Add profile page and point system - 1 day
 
-  make profile page and point system - 2 days
-
+    Add unlockable themes - 1 day
 
 #### Week 4
 _starting the polish_
 
-  request app icon from friend and make app more colorful and nice - 2 days
+    Get app-icon and add bonus aesthetic stuff - 3 days
+
+    Buffer time to add any other ideas I might have
 
 #### Week 5
 _submitting to the App Store_

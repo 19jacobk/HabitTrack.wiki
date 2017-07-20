@@ -37,7 +37,7 @@ As a user, I want to be able to set goals with deadlines so that I can improve m
 Main schedule screen will contain a calendar to schedule goals. A Today button will bring the user to the today screen, in which they can see the current goals they need to complete. An additional settings screen will allow the user to customize the colors of their scheduling.
 
 #### External services
-I will use CoreData and a calendar API
+I will use CoreData, a calendar API, a color picking API, and Eureka, a row selection API.
 
 #### Views, View Controllers, and other Classes
 * Views
